@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+.env
+.venv/
+venv/
+node_modules/
+
+.git-corrupt-backup/
+library_management.egg-info/
+
+.git-corrupt-backup/
+library_management.egg-info/
